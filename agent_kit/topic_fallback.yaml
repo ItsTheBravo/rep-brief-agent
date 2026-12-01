@@ -1,0 +1,68 @@
+# Rep Brief agent: the Fallback topic, as Copilot Studio's code editor shows a finished topic.
+#
+# tools/deploy_agent.py writes this into the agent (comment lines dropped, the flowId filled in from
+# config/tenant.json). To build by hand instead, follow BUILD_GUIDE.md step 6 and compare with this.
+#
+# Every message lands here (all other user-triggered topics and conversational boosting are turned off). The flow
+# runs the Office Script and returns the reply; the topic sends it unchanged and remembers the open store for
+# follow-up questions ("what's missing?"). The list just shown (candidates, or a chain that isn't in that town) and its
+# question are kept for one turn, so "2" or "the second one" picks from it; every other reply clears them. The SM an
+# owner is viewing as ("view as Alex") is kept until the flow sends back another (blank after "view as me"); for
+# anyone who isn't an owner the flow always sends it back blank.
+kind: AdaptiveDialog
+beginDialog:
+  kind: OnUnknownIntent
+  id: main
+  actions:
+    - kind: InvokeFlowAction
+      id: invokeFlowAction_repBrief
+      input:
+        binding:
+          text: =System.Activity.Text
+          login: =System.User.PrincipalName
+          laststore: =Coalesce(Global.LastStore, "")
+          lastcandidates: =Coalesce(Global.LastCandidates, "")
+          lastsection: =Coalesce(Global.LastSection, "")
+          viewas: =Coalesce(Global.ViewAs, "")
+      output:
+        binding:
+          reply: Topic.Reply
+          status: Topic.Status
+          store: Topic.Store
+          candidates: Topic.Candidates
+          section: Topic.Section
+          viewas: Topic.ViewAs
+      flowId: 00000000-0000-0000-0000-000000000000
+
+    - kind: ConditionGroup
+      id: conditionGroup_storeOpen
+      conditions:
+        - id: conditionItem_storeOpen
+          condition: =!IsBlank(Topic.Store)
+          actions:
+            - kind: SetVariable
+              id: setVariable_lastStore
+              variable: Global.LastStore
+              value: =Topic.Store
+
+    - kind: SetVariable
+      id: setVariable_lastCandidates
+      variable: Global.LastCandidates
+      value: =Topic.Candidates
+
+    - kind: SetVariable
+      id: setVariable_lastSection
+      variable: Global.LastSection
+      value: =Topic.Section
+
+    - kind: SetVariable
+      id: setVariable_viewAs
+      variable: Global.ViewAs
+      value: =Topic.ViewAs
+
+    - kind: SendActivity
+      id: sendActivity_reply
+      activity: "{Topic.Reply}"
+
+    - kind: EndDialog
+      id: endDialog_done

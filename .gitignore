@@ -1,0 +1,9 @@
+﻿__pycache__/
+*.py[cod]
+.env
+config/tenant.json
+data/
+config/baseline/
+config/sm_reassignments.csv
+config/sm_directory_overrides.csv
+*.xlsx

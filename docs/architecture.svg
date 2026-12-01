@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1278 410" width="1278" height="410" role="img" aria-label="Weekly build, static files, front ends" font-family="Segoe UI, system-ui, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9aa5b4"/></marker></defs>
+<rect width="1278" height="410" fill="#ffffff"/>
+<text x="24" y="34" font-size="18" font-weight="600" fill="#1b2430">Weekly build, static files, front ends</text>
+<text x="24" y="76" font-size="11" fill="#5b6675" letter-spacing="1">SOURCES</text>
+<rect x="24" y="92.0" width="190" height="56" rx="8" fill="#f4f7fb" stroke="#9aa5b4" stroke-width="1"/>
+<text x="36" y="115.0" font-size="13" font-weight="600" fill="#1b2430">Journey plan</text>
+<text x="36" y="134.0" font-size="11" fill="#5b6675">planned calls per rep</text>
+<rect x="24" y="164.0" width="190" height="56" rx="8" fill="#f4f7fb" stroke="#9aa5b4" stroke-width="1"/>
+<text x="36" y="187.0" font-size="13" font-weight="600" fill="#1b2430">Scorecard models</text>
+<text x="36" y="206.0" font-size="11" fill="#5b6675">Power BI, DAX</text>
+<rect x="24" y="236.0" width="190" height="56" rx="8" fill="#f4f7fb" stroke="#9aa5b4" stroke-width="1"/>
+<text x="36" y="259.0" font-size="13" font-weight="600" fill="#1b2430">Field system</text>
+<text x="36" y="278.0" font-size="11" fill="#5b6675">visits, orders, space</text>
+<rect x="24" y="308.0" width="190" height="56" rx="8" fill="#f4f7fb" stroke="#9aa5b4" stroke-width="1"/>
+<text x="36" y="331.0" font-size="13" font-weight="600" fill="#1b2430">KPI rules</text>
+<text x="36" y="350.0" font-size="11" fill="#5b6675">pass lines</text>
+<text x="284" y="76" font-size="11" fill="#5b6675" letter-spacing="1">WEEKLY BUILD</text>
+<rect x="284" y="164.0" width="190" height="56" rx="8" fill="#f4f7fb" stroke="#9aa5b4" stroke-width="1"/>
+<text x="296" y="187.0" font-size="13" font-weight="600" fill="#1b2430">Extract and rules</text>
+<text x="296" y="206.0" font-size="11" fill="#5b6675">tiers, gaps, priorities</text>
+<rect x="284" y="236.0" width="190" height="56" rx="8" fill="#f4f7fb" stroke="#2457a6" stroke-width="1.6"/>
+<text x="296" y="259.0" font-size="13" font-weight="600" fill="#1b2430">Reconciliation gate</text>
+<text x="296" y="278.0" font-size="11" fill="#5b6675">must equal the scorecard</text>
+<text x="544" y="76" font-size="11" fill="#5b6675" letter-spacing="1">OUTPUT</text>
+<rect x="544" y="164.0" width="190" height="56" rx="8" fill="#f4f7fb" stroke="#9aa5b4" stroke-width="1"/>
+<text x="556" y="187.0" font-size="13" font-weight="600" fill="#1b2430">Static weekly files</text>
+<text x="556" y="206.0" font-size="11" fill="#5b6675">brief, app, cards</text>
+<rect x="544" y="236.0" width="190" height="56" rx="8" fill="#f4f7fb" stroke="#9aa5b4" stroke-width="1"/>
+<text x="556" y="259.0" font-size="13" font-weight="600" fill="#1b2430">Golden phrases</text>
+<text x="556" y="278.0" font-size="11" fill="#5b6675">~950 expected answers</text>
+<text x="804" y="76" font-size="11" fill="#5b6675" letter-spacing="1">FRONT ENDS</text>
+<rect x="804" y="128.0" width="190" height="56" rx="8" fill="#f4f7fb" stroke="#9aa5b4" stroke-width="1"/>
+<text x="816" y="151.0" font-size="13" font-weight="600" fill="#1b2430">Teams agent</text>
+<text x="816" y="170.0" font-size="11" fill="#5b6675">fixed lookup, no AI text</text>
+<rect x="804" y="200.0" width="190" height="56" rx="8" fill="#f4f7fb" stroke="#9aa5b4" stroke-width="1"/>
+<text x="816" y="223.0" font-size="13" font-weight="600" fill="#1b2430">Phone app</text>
+<text x="816" y="242.0" font-size="11" fill="#5b6675">same rules in Power Fx</text>
+<rect x="804" y="272.0" width="190" height="56" rx="8" fill="#f4f7fb" stroke="#9aa5b4" stroke-width="1"/>
+<text x="816" y="295.0" font-size="13" font-weight="600" fill="#1b2430">Morning card</text>
+<text x="816" y="314.0" font-size="11" fill="#5b6675">07:00, today&#x27;s calls</text>
+<text x="1064" y="76" font-size="11" fill="#5b6675" letter-spacing="1">LOGS</text>
+<rect x="1064" y="200.0" width="190" height="56" rx="8" fill="#f4f7fb" stroke="#9aa5b4" stroke-width="1"/>
+<text x="1076" y="223.0" font-size="13" font-weight="600" fill="#1b2430">Ask and outcome logs</text>
+<text x="1076" y="242.0" font-size="11" fill="#5b6675">usage, failures, reports</text>
+<path d="M214,120.0 C249.0,120.0 249.0,192.0 284,192.0" stroke="#9aa5b4" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<path d="M214,192.0 C249.0,192.0 249.0,192.0 284,192.0" stroke="#9aa5b4" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<path d="M214,264.0 C249.0,264.0 249.0,192.0 284,192.0" stroke="#9aa5b4" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<path d="M214,336.0 C249.0,336.0 249.0,192.0 284,192.0" stroke="#9aa5b4" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<path d="M379.0,220.0 L379.0,236.0" stroke="#9aa5b4" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<path d="M474,264.0 C509.0,264.0 509.0,192.0 544,192.0" stroke="#9aa5b4" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<path d="M474,264.0 C509.0,264.0 509.0,264.0 544,264.0" stroke="#9aa5b4" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<path d="M734,192.0 C769.0,192.0 769.0,156.0 804,156.0" stroke="#9aa5b4" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<path d="M734,192.0 C769.0,192.0 769.0,228.0 804,228.0" stroke="#9aa5b4" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<path d="M734,192.0 C769.0,192.0 769.0,300.0 804,300.0" stroke="#9aa5b4" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<path d="M734,264.0 C769.0,264.0 769.0,156.0 804,156.0" stroke="#9aa5b4" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<path d="M994,156.0 C1029.0,156.0 1029.0,228.0 1064,228.0" stroke="#9aa5b4" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<path d="M994,228.0 C1029.0,228.0 1029.0,228.0 1064,228.0" stroke="#9aa5b4" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<text x="24" y="392" font-size="12" fill="#5b6675">A failed reconciliation writes nothing: last week&#x27;s files stay live. No model writes any reply.</text>
+</svg>

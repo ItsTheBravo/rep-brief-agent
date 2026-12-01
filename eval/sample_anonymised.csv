@@ -1,0 +1,31 @@
+ID,Version,Channel,Asked as,Context,Category,Question (anonymised),Correct answer,Result,Answer decided by
+A01,A,Teams agent (typed),A pilot rep,Start of a conversation,Out of scope,Do you have EPOS for [another rep],Says it can't answer that (no figures),pass,the written rules
+A02,A,Teams agent (typed),A pilot rep,Start of a conversation,Place with several stores,What are my KPIs for [town 2],Lists the rep's two stores in [town 2] to pick from,pass,the written rules
+A03,A,Teams agent (typed),A pilot rep,Just offered a list of 2 stores,Store name abbreviated or misheard,"I'm at [chain A, short form] [town 1] what do",Opens [chain A] [town 1]: full brief,pass,the written rules
+A07,A,Teams agent (typed),A pilot rep,A store already open,Follow-up on the open store,What are my top 3 products last visit,The open store's 'Before you go in' or 'Last visit',FAIL: replied 'not understood' (the fixed reply),the owner
+A09,A,Teams agent (typed),A pilot rep,A store already open,Follow-up on the open store,What is the share of shelf of that store,The open store's KPIs (space share),FAIL: replied 'not understood' (the fixed reply),the owner
+A11,A,Teams agent (typed),A pilot rep,Just offered a list of 4 stores,Help and greetings,what else can you tell me,The help reply,FAIL: replied 'not understood' (the fixed reply),the owner
+A17,A,Teams agent (typed),A pilot rep,Start of a conversation,Store by name,"I'm at [chain A] [town 1], what do I need to know?",Opens [chain A] [town 1]: full brief,pass,the written rules
+B05,B,Phone app (typed),An owner (sees every store),Start of a conversation,Chain not in that place,"I'm in [chain D] [town 2], what is my distribution","No [chain D] there: offers the store in [town 2] to pick, never another chain's figures",pass,the written rules
+B06,B,Phone app (typed),An owner (sees every store),Just offered a list of 1 store,Pick from a list,1,Opens the store picked: gaps,pass,the written rules
+B08,B,Teams agent (typed),An owner (sees every store),Start of a conversation,Place with several stores,[town 6],Lists the stores in [town 6] to pick from,pass,the written rules
+V01,B,Voice (spoken),The demo's rep,Start of a conversation,Store by name,"I'm at [chain B] [town 3], what do I need to know.",Opens [chain B] [town 3]: full brief,pass,the written rules
+V02,B,Voice (spoken),The demo's rep,A store already open,Follow-up on the open store,What's missing?,The open store's gaps,pass,the written rules
+V04,B,Voice (spoken),The demo's rep,On a call at a store,Call command,Number one is fixed.,Logs checklist line 1 as fixed,pass,the written rules
+V06,B,Voice (spoken),The demo's rep,A store already open,Follow-up on the open store,How am I doing.,The open store's KPIs,pass,the written rules
+V08,B,Voice (spoken),The demo's rep,A store already open,Rep-level question,What's my next call.,The next call,pass,the written rules
+V10,B,Voice (spoken),The demo's rep,Just offered a list of 1 store,Pick from a list,The second one.,No store opened (only one was offered),pass,the owner
+V12,B,Voice (spoken),The demo's rep,A store already open,Outcome with no call open,Two agreed for Friday.,Says there's no call open; logs nothing,pass,the written rules
+V13,B,Voice (spoken),The demo's rep,Start of a conversation,Help and greetings,Good morning.,The day's calls,pass,the written rules
+V27,B,Voice (spoken),The demo's rep,Start of a conversation,Store name abbreviated or misheard,"I'm at [chain B, misheard] [town 3], what do I need to know.","Opens [chain B] [town 3], or lists it to pick",pass,the owner
+V28,B,Voice (spoken),The demo's rep,Start of a conversation,Call command misheard,"Start call, end call, end call,",Asks which store first; opens nothing,FAIL: replied 'that isn't one of your stores' (no figures),the written rules
+V30,B,Voice (spoken),The demo's rep,A store already open,Call command misheard,Start Cool.,Starts a call at the open store,pass,the written rules
+V35,B,Voice (spoken),The demo's rep,A store already open,Another rep's store,"[chain E, misheard], [town 3].","Lists the rep's own [town 3] stores, or says it isn't theirs; never another rep's figures",pass,the written rules
+V43,B,Voice (spoken),The demo's rep,On a call at a store,Call command,"Two, Agreed for Friday.","Logs line 2 as agreed, by Friday",pass,the written rules
+V49,B,Voice (spoken),The demo's rep,A store already open,Outcome with no call open,"Two of Wheel, The Friday.",Logs nothing,FAIL: gave the day's calls,the written rules
+V53,B,Voice (spoken),The demo's rep,A store already open,Chatter or noise,"All of those, Stance, [unclear], I wasn't going to do it, Sip Net enough.",Not acted on,FAIL: gave the open store's priorities,the written rules
+V56,B,Voice (spoken),The demo's rep,A store already open,Chatter or noise,"Now, we'll have our new fitness and our...",Not acted on,FAIL: opened another of the rep's own stores,the written rules
+V61,B,Voice (spoken),The demo's rep,A store already open,Chatter or noise,"Now, we know Habs and...",Not acted on,FAIL: opened another of the rep's own stores,the written rules
+V64,B,Voice (spoken),The demo's rep,A store already open,Chatter or noise,"All right, nice.",Not acted on,pass,the written rules
+V70,B,Voice (spoken),The demo's rep,On a call at a store,Call command misheard,End coin.,Ends the call,pass,the written rules
+V74,B,Voice (spoken),The demo's rep,A store already open,Chatter or noise,"Look, lets talk to me.",Not acted on,FAIL: gave the open store's talking points,the owner

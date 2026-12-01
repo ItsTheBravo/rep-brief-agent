@@ -1,0 +1,85 @@
+{
+  "_note": "",
+  "auth_module_dir": "",
+  "environment": {
+    "id": "",
+    "name": "",
+    "dataverse": "",
+    "apihub": ""
+  },
+  "agent": {
+    "id": "",
+    "schema": "",
+    "name": "",
+    "channels": [
+      ""
+    ],
+    "engine": ""
+  },
+  "excel": {
+    "connection": "",
+    "source": "",
+    "drive": "",
+    "file": "",
+    "file_path": "",
+    "script_id": "",
+    "script_name": "",
+    "office_scripts_folder": ""
+  },
+  "flow": {
+    "name": "",
+    "id": "",
+    "connection_reference": "",
+    "log": {
+      "connection_reference": "",
+      "site": "",
+      "list": "",
+      "list_id": ""
+    }
+  },
+  "owner": "",
+  "connections": {
+    "teams": {
+      "api": "",
+      "name": ""
+    },
+    "onedrive": {
+      "api": "",
+      "name": ""
+    },
+    "sharepoint": {
+      "api": "",
+      "name": ""
+    }
+  },
+  "app": {
+    "name": "",
+    "site": "",
+    "lists": [
+      "",
+      ""
+    ],
+    "ask_flow": "",
+    "ask_flow_id": "",
+    "id": "",
+    "play_url": "",
+    "shared_with": "",
+    "data_flow_id": "",
+    "owners": [
+      ""
+    ],
+    "file_flow_id": ""
+  },
+  "card_flow": {
+    "name": "",
+    "id": "",
+    "mode": "",
+    "test_recipient": "",
+    "alert_to": ""
+  },
+  "data_flow": {
+    "name": "",
+    "connection_reference": "",
+    "id": ""
+  }
+}

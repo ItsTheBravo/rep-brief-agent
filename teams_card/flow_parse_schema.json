@@ -1,0 +1,57 @@
+{
+  "type": "object",
+  "properties": {
+    "date": {
+      "type": "string"
+    },
+    "cards": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "sm": {
+            "type": "string"
+          },
+          "login": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "calls": {
+            "type": "integer"
+          },
+          "card": {
+            "type": "object",
+            "properties": {
+              "type": {
+                "type": "string"
+              },
+              "version": {
+                "type": "string"
+              },
+              "body": {
+                "type": "array"
+              }
+            },
+            "required": [
+              "type",
+              "version",
+              "body"
+            ]
+          }
+        },
+        "required": [
+          "sm",
+          "login",
+          "calls",
+          "card"
+        ]
+      }
+    }
+  },
+  "required": [
+    "date",
+    "cards"
+  ]
+}
