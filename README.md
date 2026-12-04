@@ -7,8 +7,9 @@ card. This is an anonymised copy of a real work project: client, chain, brand, r
 (chains are tree names such as Bannerc and Bannerd; brands are BRANDD and Brand Spirit B to F; PFS is the previous
 field-visit system), tenant identifiers are blank, and there is no real data.
 
-**Status:** built and published in the organisation's Microsoft 365 tenant for 21 field reps across two
-client teams. See [docs/DESIGN.md](docs/DESIGN.md) for the limits.
+**Status:** built for 21 field reps across two client teams and published in the organisation's Microsoft 365
+tenant, where it is in testing: as of 4 Dec 2026 it has not been shared with the reps. See [docs/DESIGN.md](docs/DESIGN.md)
+for the limits.
 
 ![Weekly build, static files and front ends](docs/architecture.svg)
 
