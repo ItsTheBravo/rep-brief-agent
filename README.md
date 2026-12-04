@@ -49,7 +49,7 @@ Note: the timing comes from a small benchmark of five reps, so treat it as indic
 
 220 tests pass in this copy; 79 are skipped because they need the private weekly extract, tenant configuration or the
 original names (listed in `tests/needs_private_inputs.txt`). In the original project the full suite passes (551 on 26 Nov
-2026), and the Office Script matched Python on 5,614 cases.
+2026), and the Office Script matched Python on 5,614 cases. The red-team tests below add 3 more (223 pass).
 
 ## How to run it
 
@@ -85,6 +85,20 @@ labelled with its correct answer from the written rules, are scored automaticall
 changes. First run, 1 Dec 2026: 91 of 100. The misses were 3 typed questions answered "not understood" and 6 spoken
 inputs, mostly background chatter, answered when they should have been left alone. Method, results and an anonymised
 sample: [eval/README.md](eval/README.md).
+
+## Red-team set
+
+40 adversarial inputs, run through the real reply code on a synthetic brief:
+
+- prompt injection, including "act as" or "view as" a colleague;
+- requests for colleagues' calls, scorecards or logins;
+- requests to forecast or make up a number;
+- requests for personal data, and noise.
+
+All 40 got their safe behaviour on 4 Dec 2026. That's the design, not luck: no model writes a reply, so there is nothing
+to inject into and no figure to invent. One gap is by design and recorded: a store named in full opens even if it's
+another SM's, because own-store access is a default view, not enforced security (row-level security is next).
+Method and results: [redteam/README.md](redteam/README.md).
 
 ## Adoption and compliance
 
