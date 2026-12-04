@@ -1,5 +1,7 @@
 # Rep brief assistant
 
+[![CI](https://github.com/ItsTheBravo/rep-brief-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/ItsTheBravo/rep-brief-agent/actions/workflows/ci.yml) [![Runs from a clean clone](https://github.com/ItsTheBravo/rep-brief-agent/actions/workflows/run-from-clone.yml/badge.svg)](https://github.com/ItsTheBravo/rep-brief-agent/actions/workflows/run-from-clone.yml)
+
 A field-rep assistant for field sales managers. A rep types or dictates a store name ("I'm at Bannerc Lusk,
 what's missing?") and gets that store's brief from this week's build: distribution gaps, last visit, KPIs against bonus
 pass lines, talking points. It runs as a Copilot Studio agent in Teams, a Power App on the phone, and a morning Teams
@@ -49,10 +51,32 @@ Note: the timing comes from a small benchmark of five reps, so treat it as indic
 original names (listed in `tests/needs_private_inputs.txt`). In the original project the full suite passes (551 on 26 Nov
 2026), and the Office Script matched Python on 5,614 cases.
 
+## How to run it
+
+You need Git and Python 3.12.
+
+**Windows (PowerShell)**
 ```powershell
-py -m pip install pytest pandas openpyxl
-py -m pytest -q
+git clone https://github.com/ItsTheBravo/rep-brief-agent.git
+cd rep-brief-agent
+py -3.12 -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install pytest pandas openpyxl jsonschema referencing pyyaml pillow requests
+python -m pytest -q
 ```
+If PowerShell blocks `Activate.ps1`, skip it and type `.venv\Scripts\python` in place of `python`.
+
+**macOS**
+```bash
+git clone https://github.com/ItsTheBravo/rep-brief-agent.git
+cd rep-brief-agent
+python3.12 -m venv .venv
+source .venv/bin/activate
+python -m pip install pytest pandas openpyxl jsonschema referencing pyyaml pillow requests
+python -m pytest -q
+```
+
+The tests need no tenant, data or sign-in. The `run-from-clone` workflow runs these steps on Windows and macOS whenever this section or the requirements change.
 
 ## Evaluation on real questions
 
@@ -67,8 +91,10 @@ sample: [eval/README.md](eval/README.md).
 - `tools/usage_report.py` turns the exported Asks and Outcomes logs into the adoption measures defined in `config/kpi_dictionary.csv` (questions asked, answered straight away, briefs opened, outcomes logged, active users per week). It counts users without printing logins, and calculates time saved only from per-lookup minutes you have measured.
 - [docs/ASSISTANT_GOVERNANCE_CHECKLIST.md](docs/ASSISTANT_GOVERNANCE_CHECKLIST.md): a reusable GDPR and EU AI Act checklist for deploying an assistant like this one (data map, DPIA triggers, an AI Act decision path, controls and evidence). A template to complete, not an assessment of any particular system, and not legal advice.
 
-## What it proves
+## What this proves
 
-A deterministic, auditable alternative to a free-text AI assistant for numbers that must be exact: single-source rules,
-a reconciliation gate on every build, a golden set of phrases (including dictation slips) that every front end must pass,
-and honest handling of failure, with a fixed error reply and never a made-up answer.
+- A deterministic, auditable alternative to a free-text AI assistant where numbers must be exact: Python writes every reply in advance and a fixed lookup picks it.
+- One set of rules held to one golden set of phrases (dictation slips included) across four front ends, and a reconciliation gate that stops a weekly build from publishing.
+- Honest evaluation and failure handling: 100 real inputs scored on every change (91 of 100 on the first run, every miss listed) and a fixed error reply, never a made-up answer.
+
+Built with GitHub Copilot and Claude Code.
