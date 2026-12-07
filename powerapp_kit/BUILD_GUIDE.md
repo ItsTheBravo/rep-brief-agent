@@ -115,13 +115,12 @@ Run the self-test ─► RepBriefFile.Run("tests") ─► every case through the
 
 `data/app_data.json` holds the same data in one file, for the v3.0 fallback.
 
-**Own stores.** The app matches `User().Email` against the SM directory in the data. This is a convenience, not
-security:
+**Own stores.** The app matches `User().Email` against the SM directory in the data and shows that SM's stores first:
 
-- an SM can switch the **My stores** picker to **All pilot stores**;
+- an SM can switch the **My stores** picker to **All pilot stores**, so reps can cover for each other;
 - anyone outside the directory sees all pilot stores.
 
-The lists are protected by SharePoint permissions instead (section 3).
+The lists are protected by SharePoint permissions (section 3).
 
 **View as.** The owners listed in `config/tenant.json` (`app.owners`) see a **Viewing as** picker. Choosing an SM shows
 the app as that SM sees it: their greeting, **My stores** and their stores' cards. Questions and outcomes are still
@@ -313,7 +312,6 @@ and running the self-test on the week's cases is recommended.
 - **Weekly data.** Figures are as of the build: the header pill shows the week and the build date. It turns amber when
   the brief is more than 8 days old, and red ("Ran out …") once the plan window has ended.
 - **"Next store" follows the plan's call order.** It can't know which calls are already done.
-- **Own stores is a convenience, not security** (section 1).
 - **Not yet opened by an SM account.** The one-SM test (Alex Archer) covers the consent prompt, his open file and own
   stores, RepBriefFile running for someone other than the owner, and the open time on a phone.
 - **"Log outcomes" is the sixth chip** in a store reply's sideways row, so a rep has to swipe to it, and keyboard or

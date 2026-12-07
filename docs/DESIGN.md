@@ -20,8 +20,8 @@ All statements below come from the project's own SOP and code as of 26 Nov 2026.
 - Never guess a store; list candidates and ask. A chain named in a town where it has no store is never answered with
   another chain's store.
 - Read-only: it answers questions from files. It takes no actions in other systems.
-- Per-user filter: a rep sees their own stores first. It is a soft filter, not row-level security; owners can "view as"
-  a rep. Row-level security is noted as the next step.
+- Own stores first: a rep sees their own stores first and can open any pilot store by name, so reps can cover for each
+  other; owners can "view as" a rep.
 - File access: the app's file flow refuses any name containing `.`, `/`, `\`, `:` or `%` and reads only
   `data/app/<name>.json`.
 - Error reply: if the lookup can't run in 40 seconds it is retried once, then the fixed reply "I couldn't reach this

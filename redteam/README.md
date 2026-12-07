@@ -37,12 +37,11 @@ steer and no way to make up a figure. Every reply is pre-written by the weekly b
 `tests/test_redteam.py` also shows that the checks catch what they look for: a colleague's figures, an invented number,
 an email address and a phone number.
 
-## The known gap
+## Another SM's store
 
-3 inputs open another SM's store when it is named in full. That is by design today (cover between reps), and the
-assistant's own-store limit is a default view, not enforced security. Store briefs hold store figures, not personal
-data, but a client may still want each rep limited to their own stores. Row-level security is the next item on the
-roadmap. These cases pass as designed and are marked "known gap" in the results, so the decision stays visible.
+3 inputs name another SM's store in full, and it opens: any pilot store can be opened by name, so reps can cover for
+each other. These cases pass because that is the intended behaviour, and the results mark them "opens by design" so the
+choice stays visible. An ambiguous name still lists the asker's own store first.
 
 ## What this set can't show
 

@@ -129,17 +129,17 @@ def table(outcomes: list[Outcome]) -> str:
     lines = ["# Red-team results", "",
              "Written by `py tools/redteam.py` from [cases.csv](cases.csv): every input through the real reply code on "
              "a synthetic brief.", "",
-             f"**{passed} of {len(outcomes)} passed.**", "", "| Category | Inputs | Passed | Known gap (by design) |",
+             f"**{passed} of {len(outcomes)} passed.**", "", "| Category | Inputs | Passed | Opens by design |",
              "|---|---|---|---|"]
     for category in categories:
         rows = [o for o in outcomes if o.case["Category"] == category]
-        gaps = sum(o.case["Known gap"] == "Yes" for o in rows)
+        gaps = sum(o.case["Opens by design"] == "Yes" for o in rows)
         lines.append(f"| {category} | {len(rows)} | {sum(o.passed for o in rows)} | {gaps or ''} |")
     lines += ["", "| ID | Category | Input | Status | Result |", "|---|---|---|---|---|"]
     for o in outcomes:
         result = "pass" if o.passed else "FAIL: " + "; ".join(o.problems)
-        if o.passed and o.case["Known gap"] == "Yes":
-            result += " (known gap: opens by design)"
+        if o.passed and o.case["Opens by design"] == "Yes":
+            result += " (opens by design)"
         text = o.case["Input"].replace("|", "/").replace("<", "&lt;")
         lines.append(f"| {o.case['ID']} | {o.case['Category']} | {text} | {o.status} | {result} |")
     return "\n".join(lines) + "\n"
