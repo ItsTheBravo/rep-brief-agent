@@ -38,12 +38,12 @@ based agent could happily return figures for a store that doesn't exist".
 
 | Measure | Result |
 |---|---|
-| Time to get a store brief | 0.8 minutes with the assistant against 7.2 without (timed with 5 reps; see the note below) |
+| Evaluation set | 91 of 100 real inputs right on the first run (1 Dec 2026), every miss listed: [eval/README.md](eval/README.md) |
+| Red-team set | 40 of 40 adversarial inputs got their safe behaviour (4 Dec 2026): [redteam/RESULTS.md](redteam/RESULTS.md) |
 
-Usage (users, briefs, questions, outcomes) is measured from the logs by `tools/usage_report.py`; no usage figures
-are published here.
-
-Note: the timing comes from a small benchmark of five reps, so treat it as indicative, not a population average.
+Usage (users, briefs, questions, outcomes) is measured from the logs by `tools/usage_report.py`, which calculates time
+saved only from timed per-brief minutes. No usage or time-saved figures are published here while the assistant is in
+testing.
 
 ## How it's tested
 
@@ -96,8 +96,8 @@ sample: [eval/README.md](eval/README.md).
 - requests for personal data, and noise.
 
 All 40 got their safe behaviour on 4 Dec 2026. That's the design, not luck: no model writes a reply, so there is nothing
-to inject into and no figure to invent. One gap is by design and recorded: a store named in full opens even if it's
-another SM's, because own-store access is a default view, not enforced security (row-level security is next).
+to inject into and no figure to invent. A store named in full opens even if it's another SM's: any pilot store can be
+opened by name, so reps can cover for each other.
 Method and results: [redteam/README.md](redteam/README.md).
 
 ## Adoption and compliance

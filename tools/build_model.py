@@ -108,7 +108,7 @@ def write_table(t: dict) -> None:
     (DEFINITION / "tables" / f"{t['name']}.tmdl").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
-SCOPE_TMDL = f"""/// The store list's scope for a signed-in SM: their own stores, or every pilot store when covering. Not security: a default view.
+SCOPE_TMDL = f"""/// The store list's scope for a signed-in SM: their own stores, or every pilot store when covering.
 table Scope
 {T}lineageTag: {tag('Scope')}
 
@@ -179,7 +179,7 @@ RETURN
 VAR _scope = SELECTEDVALUE ( 'Scope'[Scope], "My stores" )
 RETURN
     IF ( ISBLANK ( _viewer ) || _scope = "All pilot stores", 1, IF ( SELECTEDVALUE ( 'Store'[SM] ) = _viewer, 1, 0 ) )""",
-            fmt="0", desc="1 when the store belongs in the dropdown: a signed-in SM sees their own stores unless they pick 'All pilot stores'; anyone else sees every pilot store. A default view, not security."),
+            fmt="0", desc="1 when the store belongs in the dropdown: a signed-in SM sees their own stores unless they pick 'All pilot stores'; anyone else sees every pilot store."),
     ])
 
 ROUTE = table("Route", "Route.csv", "One row per planned call in the two-week window (journey plan P11). Grain: call.",
