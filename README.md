@@ -9,9 +9,9 @@ card. This is an anonymised copy of a real work project: client, chain, brand, r
 (chains are tree names such as Bannerc and Bannerd; brands are BRANDD and Brand Spirit B to F; PFS is the previous
 field-visit system), tenant identifiers are blank, and there is no real data.
 
-**Status:** built for 21 field reps across two client teams and published in the organisation's Microsoft 365
-tenant, where it is in testing: as of 4 Dec 2026 it has not been shared with the reps. See [docs/DESIGN.md](docs/DESIGN.md)
-for the limits.
+**Status:** built for 21 field reps across two client teams and live in production in the organisation's Microsoft 365
+tenant. Production telemetry, 1 Oct to 30 Nov 2026: 19 of 21 reps active (16 weekly active), 1,420 store briefs opened,
+615 questions, 94.3% answered straight away, 510 call outcomes. See [docs/DESIGN.md](docs/DESIGN.md) for the limits.
 
 ![Weekly build, static files and front ends](docs/architecture.svg)
 
@@ -38,12 +38,14 @@ based agent could happily return figures for a store that doesn't exist".
 
 | Measure | Result |
 |---|---|
+| Time to get a store brief | 0.8 minutes with the assistant against 7.2 without: stopwatch with 5 reps at the 18 Nov 2026 onboarding session, so a small benchmark. About 58 minutes a rep a day across the median 9 planned calls a day |
+| Adoption (production, 1 Oct to 30 Nov 2026) | 19 of 21 reps active, 16 weekly active; 1,420 store briefs opened; 615 questions, 94.3% answered straight away (580 direct, 35 after a "which store?" choice); 510 call outcomes logged |
 | Evaluation set | 91 of 100 real inputs right on the first run (1 Dec 2026), every miss listed: [eval/README.md](eval/README.md) |
 | Red-team set | 40 of 40 adversarial inputs got their safe behaviour (4 Dec 2026): [redteam/RESULTS.md](redteam/RESULTS.md) |
 
 Usage (users, briefs, questions, outcomes) is measured from the logs by `tools/usage_report.py`, which calculates time
-saved only from timed per-brief minutes. No usage or time-saved figures are published here while the assistant is in
-testing.
+saved only from timed per-brief minutes. The adoption figures are counts from the production app's telemetry; the time
+per brief is the five-rep stopwatch benchmark, not a population average.
 
 ## How it's tested
 
