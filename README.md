@@ -10,8 +10,10 @@ card. This is an anonymised copy of a real work project: client, chain, brand, r
 field-visit system), tenant identifiers are blank, and there is no real data.
 
 **Status:** built for 21 field reps across two client teams and live in production in the organisation's Microsoft 365
-tenant. Production telemetry, 1 Oct to 30 Nov 2026: 19 of 21 reps active (16 weekly active), 1,420 store briefs opened,
-615 questions, 94.3% answered straight away, 510 call outcomes. See [docs/DESIGN.md](docs/DESIGN.md) for the limits.
+tenant. Production telemetry from the Power Apps / SharePoint Interaction and Outcomes logs (1 Oct to 30 Nov 2026, test
+accounts excluded): 19 of 21 reps active (16 weekly active), 1,420 store briefs opened, 615 questions of which 94.3% were
+resolved first time (580; the other 35 after a one-tap choice of store or product), and 510 visit outcomes logged. See
+[docs/DESIGN.md](docs/DESIGN.md) for the limits.
 
 ![Weekly build, static files and front ends](docs/architecture.svg)
 
