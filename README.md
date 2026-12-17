@@ -49,6 +49,10 @@ Usage (users, briefs, questions, outcomes) is measured from the logs by `tools/u
 saved only from timed per-brief minutes. The adoption figures are counts from the production app's telemetry; the time
 per brief is the five-rep stopwatch benchmark, not a population average.
 
+![Production telemetry for 1 Oct to 30 Nov 2026: 19 of 21 reps active, 1,420 store briefs opened, 94.3% of 615 questions resolved first time, 510 visit outcomes, and store prep down from 7.2 to 0.8 minutes](docs/img/telemetry-summary.png)
+
+*Summary of the aggregate production figures, 1 Oct to 30 Nov 2026, with the 18 Nov timing benchmark. No rep, store or client identifiers.*
+
 ## How it's tested
 
 220 tests pass in this copy; 79 are skipped because they need the private weekly extract, tenant configuration or the
